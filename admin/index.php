@@ -1,13 +1,22 @@
 <?php 
-
+    include 'session.php';
     include 'init.php';
     include $template."header.inc";
 
 ?>
+        <!-- Header Begin -->
 
+        <header>
+            <nav>
 
+            </nav>
+            
+        </header>
 
-    Welcome To Index
+    <!-- Header End -->
+
+    <?php include 'login.php'; ?>
+    
 
 
 
