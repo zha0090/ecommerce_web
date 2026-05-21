@@ -69,7 +69,3 @@ Contributions are welcome! If you'd like to contribute to this ecommerce web app
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
-
-## Contact
-
-For any inquiries or feedback, please contact [houssammrabet5@gmail.com](mailto:houssammrabet5@gmail.com).
